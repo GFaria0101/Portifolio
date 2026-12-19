@@ -1,0 +1,752 @@
+{
+  "Início": {
+    "en": "Home",
+    "es": "Inicio",
+    "fr": "Accueil"
+  },
+  "Sobre mim": {
+    "en": "About me",
+    "es": "Sobre mí",
+    "fr": "À propos"
+  },
+  "Experiência e Formação": {
+    "en": "Experience & Education",
+    "es": "Experiencia y formación",
+    "fr": "Expérience et formation"
+  },
+  "Projetos": {
+    "en": "Projects",
+    "es": "Proyectos",
+    "fr": "Projets"
+  },
+  "Contacto": {
+    "en": "Contact",
+    "es": "Contacto",
+    "fr": "Contact"
+  },
+  "Idioma": {
+    "en": "Language",
+    "es": "Idioma",
+    "fr": "Langue"
+  },
+  "Abrir menu": {
+    "en": "Open menu",
+    "es": "Abrir menú",
+    "fr": "Ouvrir le menu"
+  },
+  "Ativar tema claro": {
+    "en": "Switch to light mode",
+    "es": "Activar tema claro",
+    "fr": "Activer le thème clair"
+  },
+  "Ativar tema escuro": {
+    "en": "Switch to dark mode",
+    "es": "Activar tema oscuro",
+    "fr": "Activer le thème sombre"
+  },
+  "Claro": {
+    "en": "Light",
+    "es": "Claro",
+    "fr": "Clair"
+  },
+  "Escuro": {
+    "en": "Dark",
+    "es": "Oscuro",
+    "fr": "Sombre"
+  },
+  "Olá!": {
+    "en": "Hello!",
+    "es": "¡Hola!",
+    "fr": "Bonjour !"
+  },
+  "Sou": {
+    "en": "I'm",
+    "es": "Soy",
+    "fr": "Je suis"
+  },
+  "Monograma de Gabriel Faria": {
+    "en": "Gabriel Faria monogram",
+    "es": "Monograma de Gabriel Faria",
+    "fr": "Monogramme de Gabriel Faria"
+  },
+  "O que eu faço?": {
+    "en": "What do I do?",
+    "es": "¿Qué hago?",
+    "fr": "Que fais-je ?"
+  },
+  "Portfólio profissional": {
+    "en": "Professional portfolio",
+    "es": "Portafolio profesional",
+    "fr": "Portfolio professionnel"
+  },
+  "Percurso profissional e formação académica": {
+    "en": "Professional background and education",
+    "es": "Trayectoria profesional y formación académica",
+    "fr": "Parcours professionnel et formation"
+  },
+  "Visitar GitHub": {
+    "en": "Visit GitHub",
+    "es": "Visitar GitHub",
+    "fr": "Voir GitHub"
+  },
+  "Ver código no GitHub": {
+    "en": "View code on GitHub",
+    "es": "Ver código en GitHub",
+    "fr": "Voir le code sur GitHub"
+  },
+  "Soft Skills, Idiomas, Linguagens e Hobbies": {
+    "en": "Soft Skills, Spoken Languages, Programming Languages & Hobbies",
+    "es": "Habilidades, idiomas, lenguajes y aficiones",
+    "fr": "Compétences, langues, langages et loisirs"
+  },
+  "Data de nascimento:": {
+    "en": "Date of birth:",
+    "es": "Fecha de nacimiento:",
+    "fr": "Date de naissance :"
+  },
+  "6 de fevereiro de 1997": {
+    "en": "6 February 1997",
+    "es": "6 de febrero de 1997",
+    "fr": "6 février 1997"
+  },
+  "Origem:": {
+    "en": "From:",
+    "es": "Origen:",
+    "fr": "Origine :"
+  },
+  "Rio de Janeiro, Rio de Janeiro, Brasil": {
+    "en": "Rio de Janeiro, Rio de Janeiro, Brazil",
+    "es": "Río de Janeiro, Río de Janeiro, Brasil",
+    "fr": "Rio de Janeiro, Rio de Janeiro, Brésil"
+  },
+  "Principais linguagens de programação": {
+    "en": "Main programming languages",
+    "es": "Principales lenguajes de programación",
+    "fr": "Principaux langages de programmation"
+  },
+  "Idiomas": {
+    "en": "Spoken languages",
+    "es": "Idiomas",
+    "fr": "Langues"
+  },
+  "Principais Soft Skills": {
+    "en": "Main soft skills",
+    "es": "Principales habilidades personales",
+    "fr": "Principales compétences humaines"
+  },
+  "Meus hobbies e interesses": {
+    "en": "My hobbies and interests",
+    "es": "Mis aficiones e intereses",
+    "fr": "Mes loisirs et centres d’intérêt"
+  },
+  "Hobbies e interesses": {
+    "en": "Hobbies and interests",
+    "es": "Aficiones e intereses",
+    "fr": "Loisirs et centres d’intérêt"
+  },
+  "Dados": {
+    "en": "Data",
+    "es": "Datos",
+    "fr": "Données"
+  },
+  "Suporte Aplicacional": {
+    "en": "Application Support",
+    "es": "Soporte de aplicaciones",
+    "fr": "Support applicatif"
+  },
+  "Projeto pessoal": {
+    "en": "Personal project",
+    "es": "Proyecto personal",
+    "fr": "Projet personnel"
+  },
+  "Site para apresentar a minha experiência em suporte aplicacional, sistemas e automação. Adaptado a partir do portfólio de MarciaBM.": {
+    "en": "A website presenting my experience in application support, systems and automation. Adapted from MarciaBM’s portfolio.",
+    "es": "Sitio web para presentar mi experiencia en soporte de aplicaciones, sistemas y automatización. Adaptado del portafolio de MarciaBM.",
+    "fr": "Site présentant mon expérience en support applicatif, systèmes et automatisation. Adapté du portfolio de MarciaBM."
+  },
+  "Experiência": {
+    "en": "Experience",
+    "es": "Experiencia",
+    "fr": "Expérience"
+  },
+  "Formação": {
+    "en": "Education",
+    "es": "Formación",
+    "fr": "Formation"
+  },
+  "Análise e Desenvolvimento de Sistemas": {
+    "en": "Systems Analysis and Development",
+    "es": "Análisis y desarrollo de sistemas",
+    "fr": "Analyse et développement de systèmes"
+  },
+  "Vamos conversar?": {
+    "en": "Let’s connect!",
+    "es": "¿Hablamos?",
+    "fr": "Échangeons !"
+  },
+  "Acompanhe o meu percurso profissional no LinkedIn e os meus projetos no GitHub.": {
+    "en": "Follow my professional journey on LinkedIn and my projects on GitHub.",
+    "es": "Sigue mi trayectoria profesional en LinkedIn y mis proyectos en GitHub.",
+    "fr": "Suivez mon parcours professionnel sur LinkedIn et mes projets sur GitHub."
+  },
+  "Motivação por desafios": {
+    "en": "Motivated by challenges",
+    "es": "Motivación por los desafíos",
+    "fr": "Motivation face aux défis"
+  },
+  "Organização": {
+    "en": "Organisation",
+    "es": "Organización",
+    "fr": "Organisation"
+  },
+  "Trabalho sob pressão": {
+    "en": "Working under pressure",
+    "es": "Trabajo bajo presión",
+    "fr": "Travail sous pression"
+  },
+  "Comunicação": {
+    "en": "Communication",
+    "es": "Comunicación",
+    "fr": "Communication"
+  },
+  "Pensamento crítico": {
+    "en": "Critical thinking",
+    "es": "Pensamiento crítico",
+    "fr": "Esprit critique"
+  },
+  "Séries de TV": {
+    "en": "TV series",
+    "es": "Series de televisión",
+    "fr": "Séries télévisées"
+  },
+  "Ginásio": {
+    "en": "Gym",
+    "es": "Gimnasio",
+    "fr": "Salle de sport"
+  },
+  "Atividades ao ar livre": {
+    "en": "Outdoor activities",
+    "es": "Actividades al aire libre",
+    "fr": "Activités de plein air"
+  },
+  "Jogos de tabuleiro": {
+    "en": "Board games",
+    "es": "Juegos de mesa",
+    "fr": "Jeux de société"
+  },
+  "Videojogos": {
+    "en": "Video games",
+    "es": "Videojuegos",
+    "fr": "Jeux vidéo"
+  },
+  "Perfil profissional": {
+    "en": "Professional profile",
+    "es": "Perfil profesional",
+    "fr": "Profil professionnel"
+  },
+  "Competências": {
+    "en": "Skills",
+    "es": "Competencias",
+    "fr": "Compétences"
+  },
+  "Experiência profissional": {
+    "en": "Professional experience",
+    "es": "Experiencia profesional",
+    "fr": "Expérience professionnelle"
+  },
+  "Imprimir / guardar em PDF": {
+    "en": "Print / save as PDF",
+    "es": "Imprimir / guardar como PDF",
+    "fr": "Imprimer / enregistrer en PDF"
+  },
+  "Voltar ao portfólio": {
+    "en": "Back to portfolio",
+    "es": "Volver al portafolio",
+    "fr": "Retour au portfolio"
+  },
+  "Voltar ao topo": {
+    "en": "Back to top",
+    "es": "Volver arriba",
+    "fr": "Retour en haut"
+  },
+  "Profissional de ": {
+    "en": "A professional in ",
+    "es": "Profesional de ",
+    "fr": "Professionnel du "
+  },
+  ", com experiência em ": {
+    "en": ", with experience in ",
+    "es": ", con experiencia en ",
+    "fr": ", avec une expérience en "
+  },
+  "Gabriel Faria | Portfólio": {
+    "en": "Gabriel Faria | Portfolio",
+    "es": "Gabriel Faria | Portafolio",
+    "fr": "Gabriel Faria | Portfolio"
+  },
+  "Ler livros": {
+    "en": "Reading books",
+    "es": "Leer libros",
+    "fr": "Lire des livres"
+  },
+  "Viajar": {
+    "en": "Travelling",
+    "es": "Viajar",
+    "fr": "Voyager"
+  },
+  "Consultas e validação de dados": {
+    "en": "Data queries and validation",
+    "es": "Consultas y validación de datos",
+    "fr": "Requêtes et validation de données"
+  },
+  "Administração de sistemas e automação": {
+    "en": "System administration and automation",
+    "es": "Administración de sistemas y automatización",
+    "fr": "Administration système et automatisation"
+  },
+  "Português": {
+    "en": "Portuguese",
+    "es": "Portugués",
+    "fr": "Portugais"
+  },
+  "Inglês": {
+    "en": "English",
+    "es": "Inglés",
+    "fr": "Anglais"
+  },
+  "Espanhol": {
+    "en": "Spanish",
+    "es": "Español",
+    "fr": "Espagnol"
+  },
+  "Francês": {
+    "en": "French",
+    "es": "Francés",
+    "fr": "Français"
+  },
+  "Nativo": {
+    "en": "Native",
+    "es": "Nativo",
+    "fr": "Langue maternelle"
+  },
+  "Certificações e Badges": {
+    "en": "Certifications & Badges",
+    "es": "Certificaciones e insignias",
+    "fr": "Certifications et badges"
+  },
+  "Certificações em andamento": {
+    "en": "Certifications in progress",
+    "es": "Certificaciones en curso",
+    "fr": "Certifications en cours"
+  },
+  "Em breve, novidades por aqui.": {
+    "en": "Updates coming soon.",
+    "es": "Pronto habrá novedades.",
+    "fr": "Des nouvelles bientôt."
+  },
+  "Veja meu currículo": {
+    "en": "View my resume",
+    "es": "Ver mi currículum",
+    "fr": "Voir mon curriculum vitae"
+  },
+  "Suporte Aplicacional e de Produção": {
+    "en": "Application and Production Support",
+    "es": "Soporte de aplicaciones y producción",
+    "fr": "Support applicatif et de production"
+  },
+  "NOV 2026 — ATUAL": {
+    "en": "NOV 2026 — PRESENT",
+    "es": "NOV 2026 — ACTUALIDAD",
+    "fr": "NOV 2026 — AUJOURD’HUI"
+  },
+  "Suporte aplicacional e de produção ao sistema de bilhética navegante, incluindo o Portal do Operador.": {
+    "en": "Application and production support for the navegante ticketing system, including the Operator Portal.",
+    "es": "Soporte de aplicaciones y producción del sistema de billetaje navegante, incluido el Portal del Operador.",
+    "fr": "Support applicatif et de production du système de billettique navegante, y compris le Portail Opérateur."
+  },
+  "Monitorização de microsserviços, APIs e bases de dados PostgreSQL e MongoDB, com análise de métricas no Grafana e de logs.": {
+    "en": "Monitoring of microservices, APIs and PostgreSQL and MongoDB databases, analysing metrics in Grafana and logs.",
+    "es": "Monitorización de microservicios, APIs y bases de datos PostgreSQL y MongoDB, con análisis de métricas en Grafana y de logs.",
+    "fr": "Supervision des microservices, des API et des bases de données PostgreSQL et MongoDB, avec analyse des métriques dans Grafana et des logs."
+  },
+  "Diagnóstico de falhas de integração com testes de APIs REST no Postman e investigação de divergências em vendas, carregamentos, saldos e anulações.": {
+    "en": "Diagnosis of integration failures through REST API testing in Postman and investigation of discrepancies in sales, top-ups, balances and cancellations.",
+    "es": "Diagnóstico de fallos de integración con pruebas de APIs REST en Postman e investigación de discrepancias en ventas, recargas, saldos y anulaciones.",
+    "fr": "Diagnostic des défaillances d’intégration par des tests d’API REST dans Postman et analyse des écarts de ventes, rechargements, soldes et annulations."
+  },
+  "Triagem de incidentes no GLPI, registo de defeitos no Azure DevOps e validação de correções com as equipas de desenvolvimento e DevOps em sprints Scrum.": {
+    "en": "Incident triage in GLPI, defect tracking in Azure DevOps and validation of fixes with the development and DevOps teams in Scrum sprints.",
+    "es": "Triaje de incidencias en GLPI, registro de defectos en Azure DevOps y validación de correcciones con los equipos de desarrollo y DevOps en sprints Scrum.",
+    "fr": "Tri des incidents dans GLPI, suivi des anomalies dans Azure DevOps et validation des correctifs avec les équipes de développement et DevOps en sprints Scrum."
+  },
+  "Administração de Sistemas e Infraestrutura": {
+    "en": "Systems and Infrastructure Administration",
+    "es": "Administración de sistemas e infraestructura",
+    "fr": "Administration des systèmes et de l’infrastructure"
+  },
+  "MAR 2025 — NOV 2026": {
+    "en": "MAR 2025 — NOV 2026",
+    "es": "MAR 2025 — NOV 2026",
+    "fr": "MARS 2025 — NOV 2026"
+  },
+  "Administração e suporte a Windows Server, Microsoft 365, Active Directory e Intune (MDM), com diagnóstico remoto de postos de trabalho via MECM/SCCM.": {
+    "en": "Administration and support of Windows Server, Microsoft 365, Active Directory and Intune (MDM), with remote workstation troubleshooting via MECM/SCCM.",
+    "es": "Administración y soporte de Windows Server, Microsoft 365, Active Directory e Intune (MDM), con diagnóstico remoto de puestos de trabajo mediante MECM/SCCM.",
+    "fr": "Administration et support de Windows Server, Microsoft 365, Active Directory et Intune (MDM), avec diagnostic à distance des postes de travail via MECM/SCCM."
+  },
+  "Diagnóstico de incidentes escalados em aplicações empresariais: análise de logs, consultas SQL, troubleshooting de APIs e integrações e análise de causa raiz (RCA).": {
+    "en": "Diagnosis of escalated incidents in business applications: log analysis, SQL queries, API and integration troubleshooting and root cause analysis (RCA).",
+    "es": "Diagnóstico de incidencias escaladas en aplicaciones empresariales: análisis de logs, consultas SQL, troubleshooting de APIs e integraciones y análisis de causa raíz (RCA).",
+    "fr": "Diagnostic des incidents escaladés sur les applications métier : analyse des logs, requêtes SQL, dépannage des API et des intégrations et analyse des causes racines (RCA)."
+  },
+  "Monitorização de sistemas e aplicações, patching e atualizações da infraestrutura associada.": {
+    "en": "Monitoring of systems and applications, patching and updates of the related infrastructure.",
+    "es": "Monitorización de sistemas y aplicaciones, parches y actualizaciones de la infraestructura asociada.",
+    "fr": "Supervision des systèmes et des applications, correctifs et mises à jour de l’infrastructure associée."
+  },
+  "Gestão de tickets em ServiceNow e OTRS segundo práticas ITIL e SLA, gestão da CMDB e coordenação de equipas e tarefas.": {
+    "en": "Ticket management in ServiceNow and OTRS following ITIL practices and SLAs, CMDB management and coordination of teams and tasks.",
+    "es": "Gestión de tickets en ServiceNow y OTRS según prácticas ITIL y SLA, gestión de la CMDB y coordinación de equipos y tareas.",
+    "fr": "Gestion des tickets dans ServiceNow et OTRS selon les pratiques ITIL et les SLA, gestion de la CMDB et coordination des équipes et des tâches."
+  },
+  "Suporte Técnico e Coordenação de Equipas de Campo": {
+    "en": "Technical Support and Field Team Coordination",
+    "es": "Soporte técnico y coordinación de equipos de campo",
+    "fr": "Support technique et coordination des équipes terrain"
+  },
+  "DEZ 2019 — NOV 2023": {
+    "en": "DEC 2019 — NOV 2023",
+    "es": "DIC 2019 — NOV 2023",
+    "fr": "DÉC 2019 — NOV 2023"
+  },
+  "Suporte de 1.ª e 2.ª linha e diagnóstico de incidentes de hardware, sistemas operativos e redes.": {
+    "en": "1st and 2nd line support and troubleshooting of hardware, operating system and network incidents.",
+    "es": "Soporte de 1.ª y 2.ª línea y diagnóstico de incidencias de hardware, sistemas operativos y redes.",
+    "fr": "Support de niveau 1 et 2 et diagnostic des incidents matériels, systèmes d’exploitation et réseaux."
+  },
+  "Gestão de contas e permissões de acesso no Active Directory.": {
+    "en": "Management of accounts and access permissions in Active Directory.",
+    "es": "Gestión de cuentas y permisos de acceso en Active Directory.",
+    "fr": "Gestion des comptes et des droits d’accès dans Active Directory."
+  },
+  "Coordenação de equipas de Field Support, atribuição de tickets às equipas de campo e acompanhamento de SLA.": {
+    "en": "Coordination of Field Support teams, ticket assignment to field teams and SLA tracking.",
+    "es": "Coordinación de equipos de Field Support, asignación de tickets a los equipos de campo y seguimiento de SLA.",
+    "fr": "Coordination des équipes Field Support, attribution des tickets aux équipes terrain et suivi des SLA."
+  },
+  "Técnico de Suporte de TI": {
+    "en": "IT Support Technician",
+    "es": "Técnico de soporte TI",
+    "fr": "Technicien support informatique"
+  },
+  "FEV 2017 — NOV 2019": {
+    "en": "FEB 2017 — NOV 2019",
+    "es": "FEB 2017 — NOV 2019",
+    "fr": "FÉV 2017 — NOV 2019"
+  },
+  "Suporte a utilizadores empresariais e instalação, configuração e troubleshooting de sistemas Windows e Linux.": {
+    "en": "Support for business users and installation, configuration and troubleshooting of Windows and Linux systems.",
+    "es": "Soporte a usuarios empresariales e instalación, configuración y troubleshooting de sistemas Windows y Linux.",
+    "fr": "Support aux utilisateurs en entreprise et installation, configuration et dépannage de systèmes Windows et Linux."
+  },
+  "Apoio a redes, switches, routers, firewalls e VPN, servidores e infraestrutura crítica de datacenter.": {
+    "en": "Support for networks, switches, routers, firewalls and VPN, servers and critical datacenter infrastructure.",
+    "es": "Soporte de redes, switches, routers, firewalls y VPN, servidores e infraestructura crítica de datacenter.",
+    "fr": "Support des réseaux, switchs, routeurs, pare-feu et VPN, des serveurs et de l’infrastructure critique du datacenter."
+  },
+  "Organização de racks, cablagem estruturada, inventário de equipamentos e gestão de tickets no Jira.": {
+    "en": "Rack organisation, structured cabling, equipment inventory and ticket management in Jira.",
+    "es": "Organización de racks, cableado estructurado, inventario de equipos y gestión de tickets en Jira.",
+    "fr": "Organisation des baies, câblage structuré, inventaire du matériel et gestion des tickets dans Jira."
+  },
+  "Curso Superior de Tecnologia (CST) em Análise e Desenvolvimento de Sistemas": {
+    "en": "Associate Degree in Technology (CST) in Systems Analysis and Development",
+    "es": "Título Superior de Tecnología (CST) en Análisis y Desarrollo de Sistemas",
+    "fr": "Diplôme supérieur de technologie (CST) en analyse et développement de systèmes"
+  },
+  "Faculdades Integradas Simonsen, Brasil": {
+    "en": "Faculdades Integradas Simonsen, Brazil",
+    "es": "Faculdades Integradas Simonsen, Brasil",
+    "fr": "Faculdades Integradas Simonsen, Brésil"
+  },
+  "JUN 2019 — JUL 2022": {
+    "en": "JUN 2019 — JUL 2022",
+    "es": "JUN 2019 — JUL 2022",
+    "fr": "JUIN 2019 — JUIL 2022"
+  },
+  "Formação superior em análise, desenvolvimento e manutenção de sistemas de informação.": {
+    "en": "Higher education in the analysis, development and maintenance of information systems.",
+    "es": "Formación superior en análisis, desarrollo y mantenimiento de sistemas de información.",
+    "fr": "Formation supérieure en analyse, développement et maintenance de systèmes d’information."
+  },
+  "Projetos freelance": {
+    "en": "Freelance Projects",
+    "es": "Proyectos freelance",
+    "fr": "Projets freelance"
+  },
+  "Desenvolvimento Web e Integrações": {
+    "en": "Web Development and Integrations",
+    "es": "Desarrollo web e integraciones",
+    "fr": "Développement web et intégrations"
+  },
+  "JUN 2024 — FEV 2025 · Remoto": {
+    "en": "JUN 2024 — FEB 2025 · Remote",
+    "es": "JUN 2024 — FEB 2025 · Remoto",
+    "fr": "JUIN 2024 — FÉV 2025 · À distance"
+  },
+  "Desenvolvimento e manutenção de aplicações web com PHP e JavaScript, com controlo de versões em Git, em sprints Scrum e em colaboração com DevOps.": {
+    "en": "Development and maintenance of web applications with PHP and JavaScript, using Git version control, in Scrum sprints and in collaboration with DevOps.",
+    "es": "Desarrollo y mantenimiento de aplicaciones web con PHP y JavaScript, con control de versiones en Git, en sprints Scrum y en colaboración con DevOps.",
+    "fr": "Développement et maintenance d’applications web en PHP et JavaScript, avec gestion de versions Git, en sprints Scrum et en collaboration avec DevOps."
+  },
+  "Investigação de falhas em aplicações Java e integrações, com análise das respostas das APIs e do fluxo de mensagens em Kafka.": {
+    "en": "Investigation of failures in Java applications and integrations, analysing API responses and Kafka message flows.",
+    "es": "Investigación de fallos en aplicaciones Java e integraciones, con análisis de las respuestas de las APIs y del flujo de mensajes en Kafka.",
+    "fr": "Analyse des défaillances d’applications Java et d’intégrations, en examinant les réponses des API et les flux de messages Kafka."
+  },
+  "Validação de dados em MySQL, PostgreSQL, SQL Server e MongoDB.": {
+    "en": "Data validation in MySQL, PostgreSQL, SQL Server and MongoDB.",
+    "es": "Validación de datos en MySQL, PostgreSQL, SQL Server y MongoDB.",
+    "fr": "Validation des données dans MySQL, PostgreSQL, SQL Server et MongoDB."
+  },
+  "Infraestrutura Cloud, Linux e Automação": {
+    "en": "Cloud Infrastructure, Linux and Automation",
+    "es": "Infraestructura cloud, Linux y automatización",
+    "fr": "Infrastructure cloud, Linux et automatisation"
+  },
+  "DEZ 2023 — MAI 2024 · Híbrido": {
+    "en": "DEC 2023 — MAY 2024 · Hybrid",
+    "es": "DIC 2023 — MAY 2024 · Híbrido",
+    "fr": "DÉC 2023 — MAI 2024 · Hybride"
+  },
+  "Operação de sistemas Linux em ambientes AWS e Microsoft Azure e diagnóstico de falhas no sistema operativo e nos serviços alojados.": {
+    "en": "Operation of Linux systems in AWS and Microsoft Azure environments and troubleshooting of OS and hosted service failures.",
+    "es": "Operación de sistemas Linux en entornos AWS y Microsoft Azure y diagnóstico de fallos del sistema operativo y de los servicios alojados.",
+    "fr": "Exploitation de systèmes Linux dans des environnements AWS et Microsoft Azure et diagnostic des pannes du système et des services hébergés."
+  },
+  "Monitorização de aplicações e infraestrutura com Dynatrace e Zabbix, com análise de alertas e métricas.": {
+    "en": "Application and infrastructure monitoring with Dynatrace and Zabbix, analysing alerts and metrics.",
+    "es": "Monitorización de aplicaciones e infraestructura con Dynatrace y Zabbix, con análisis de alertas y métricas.",
+    "fr": "Supervision des applications et de l’infrastructure avec Dynatrace et Zabbix, avec analyse des alertes et des métriques."
+  },
+  "Automação de tarefas com Bash, Python e PowerShell e apoio à gestão de certificados.": {
+    "en": "Task automation with Bash, Python and PowerShell and support for certificate management.",
+    "es": "Automatización de tareas con Bash, Python y PowerShell y apoyo a la gestión de certificados.",
+    "fr": "Automatisation des tâches avec Bash, Python et PowerShell et appui à la gestion des certificats."
+  },
+  "Projetos freelance e pessoais em desenvolvimento web, integrações, cloud e automação. Explore o código deste portfólio no GitHub.": {
+    "en": "Freelance and personal projects in web development, integrations, cloud and automation. Explore this portfolio’s code on GitHub.",
+    "es": "Proyectos freelance y personales de desarrollo web, integraciones, cloud y automatización. Explora el código de este portafolio en GitHub.",
+    "fr": "Projets freelance et personnels en développement web, intégrations, cloud et automatisation. Retrouvez le code de ce portfolio sur GitHub."
+  },
+  "Projeto freelance · Desenvolvimento Web e Integrações": {
+    "en": "Freelance project · Web Development and Integrations",
+    "es": "Proyecto freelance · Desarrollo web e integraciones",
+    "fr": "Projet freelance · Développement web et intégrations"
+  },
+  "Desenvolvimento e manutenção de aplicações web com PHP e JavaScript numa equipa Scrum. Investigação de falhas em aplicações Java, APIs e mensagens Kafka, com validação de dados em bases SQL e MongoDB.": {
+    "en": "Development and maintenance of web applications with PHP and JavaScript in a Scrum team. Investigation of failures in Java applications, APIs and Kafka messages, with data validation in SQL databases and MongoDB.",
+    "es": "Desarrollo y mantenimiento de aplicaciones web con PHP y JavaScript en un equipo Scrum. Investigación de fallos en aplicaciones Java, APIs y mensajes Kafka, con validación de datos en bases SQL y MongoDB.",
+    "fr": "Développement et maintenance d’applications web en PHP et JavaScript au sein d’une équipe Scrum. Analyse des défaillances d’applications Java, d’API et de messages Kafka, avec validation des données dans des bases SQL et MongoDB."
+  },
+  "Projeto freelance · Infraestrutura Cloud, Linux e Automação": {
+    "en": "Freelance project · Cloud Infrastructure, Linux and Automation",
+    "es": "Proyecto freelance · Infraestructura cloud, Linux y automatización",
+    "fr": "Projet freelance · Infrastructure cloud, Linux et automatisation"
+  },
+  "Operação de sistemas Linux em AWS e Microsoft Azure, monitorização com Dynatrace e Zabbix e automação de tarefas operacionais com Bash, Python e PowerShell.": {
+    "en": "Operation of Linux systems on AWS and Microsoft Azure, monitoring with Dynatrace and Zabbix and automation of operational tasks with Bash, Python and PowerShell.",
+    "es": "Operación de sistemas Linux en AWS y Microsoft Azure, monitorización con Dynatrace y Zabbix y automatización de tareas operativas con Bash, Python y PowerShell.",
+    "fr": "Exploitation de systèmes Linux sur AWS et Microsoft Azure, supervision avec Dynatrace et Zabbix et automatisation des tâches d’exploitation avec Bash, Python et PowerShell."
+  },
+  "Suporte Aplicacional e Gestão de Serviços de TI": {
+    "en": "Application Support and IT Service Management",
+    "es": "Soporte de aplicaciones y gestión de servicios TI",
+    "fr": "Support applicatif et gestion des services IT"
+  },
+  "Suporte aplicacional e de produção L1/L2/L3, técnico e funcional.": {
+    "en": "L1/L2/L3 application and production support, both technical and functional.",
+    "es": "Soporte de aplicaciones y producción L1/L2/L3, técnico y funcional.",
+    "fr": "Support applicatif et de production N1/N2/N3, technique et fonctionnel."
+  },
+  "Investigação e resolução de incidentes, gestão de problemas, troubleshooting, análise de logs e análise de causa raiz (RCA).": {
+    "en": "Incident investigation and resolution, problem management, troubleshooting, log analysis and root cause analysis (RCA).",
+    "es": "Investigación y resolución de incidencias, gestión de problemas, troubleshooting, análisis de logs y análisis de causa raíz (RCA).",
+    "fr": "Analyse et résolution des incidents, gestion des problèmes, dépannage, analyse des logs et analyse des causes racines (RCA)."
+  },
+  "Gestão de prioridades e SLA, documentação técnica e CMDB, com práticas ITIL e ISO 20000.": {
+    "en": "Priority and SLA management, technical documentation and CMDB, following ITIL and ISO 20000 practices.",
+    "es": "Gestión de prioridades y SLA, documentación técnica y CMDB, con prácticas ITIL e ISO 20000.",
+    "fr": "Gestion des priorités et des SLA, documentation technique et CMDB, selon les pratiques ITIL et ISO 20000."
+  },
+  "Tickets em GLPI, Azure DevOps, ServiceNow, OTRS, Jira e Zendesk; documentação em Confluence.": {
+    "en": "Tickets in GLPI, Azure DevOps, ServiceNow, OTRS, Jira and Zendesk; documentation in Confluence.",
+    "es": "Tickets en GLPI, Azure DevOps, ServiceNow, OTRS, Jira y Zendesk; documentación en Confluence.",
+    "fr": "Tickets dans GLPI, Azure DevOps, ServiceNow, OTRS, Jira et Zendesk ; documentation dans Confluence."
+  },
+  "Experiência com Scrum em equipas de suporte aplicacional e desenvolvimento de software.": {
+    "en": "Scrum experience in application support and software development teams.",
+    "es": "Experiencia con Scrum en equipos de soporte de aplicaciones y desarrollo de software.",
+    "fr": "Expérience de Scrum au sein d’équipes de support applicatif et de développement logiciel."
+  },
+  "Sistemas, Identidade e Ambiente Microsoft": {
+    "en": "Systems, Identity and Microsoft Environment",
+    "es": "Sistemas, identidad y entorno Microsoft",
+    "fr": "Systèmes, identités et environnement Microsoft"
+  },
+  "Windows Server 2016/2019/2022 e Linux (Ubuntu, Arch Linux e Red Hat).": {
+    "en": "Windows Server 2016/2019/2022 and Linux (Ubuntu, Arch Linux and Red Hat).",
+    "es": "Windows Server 2016/2019/2022 y Linux (Ubuntu, Arch Linux y Red Hat).",
+    "fr": "Windows Server 2016/2019/2022 et Linux (Ubuntu, Arch Linux et Red Hat)."
+  },
+  "Active Directory, políticas de grupo (GPO), Microsoft 365 e Exchange Online.": {
+    "en": "Active Directory, Group Policy (GPO), Microsoft 365 and Exchange Online.",
+    "es": "Active Directory, directivas de grupo (GPO), Microsoft 365 y Exchange Online.",
+    "fr": "Active Directory, stratégies de groupe (GPO), Microsoft 365 et Exchange Online."
+  },
+  "Gestão de dispositivos com Intune (MDM) e Microsoft Endpoint Configuration Manager (MECM/SCCM).": {
+    "en": "Device management with Intune (MDM) and Microsoft Endpoint Configuration Manager (MECM/SCCM).",
+    "es": "Gestión de dispositivos con Intune (MDM) y Microsoft Endpoint Configuration Manager (MECM/SCCM).",
+    "fr": "Gestion des appareils avec Intune (MDM) et Microsoft Endpoint Configuration Manager (MECM/SCCM)."
+  },
+  "Virtualização e ambientes remotos com VMware, Hyper-V e Citrix.": {
+    "en": "Virtualisation and remote environments with VMware, Hyper-V and Citrix.",
+    "es": "Virtualización y entornos remotos con VMware, Hyper-V y Citrix.",
+    "fr": "Virtualisation et environnements distants avec VMware, Hyper-V et Citrix."
+  },
+  "Aplicações empresariais: Microsoft Excel avançado, Power BI, SharePoint, Salesforce e SAP.": {
+    "en": "Business applications: advanced Microsoft Excel, Power BI, SharePoint, Salesforce and SAP.",
+    "es": "Aplicaciones empresariales: Microsoft Excel avanzado, Power BI, SharePoint, Salesforce y SAP.",
+    "fr": "Applications métier : Microsoft Excel avancé, Power BI, SharePoint, Salesforce et SAP."
+  },
+  "Bases de Dados, Aplicações e Integrações": {
+    "en": "Databases, Applications and Integrations",
+    "es": "Bases de datos, aplicaciones e integraciones",
+    "fr": "Bases de données, applications et intégrations"
+  },
+  "Consultas SQL, validação e análise de dados para suporte e diagnóstico.": {
+    "en": "SQL queries, data validation and analysis for support and troubleshooting.",
+    "es": "Consultas SQL, validación y análisis de datos para soporte y diagnóstico.",
+    "fr": "Requêtes SQL, validation et analyse des données pour le support et le diagnostic."
+  },
+  "SQL Server, Oracle, MySQL, PostgreSQL, MongoDB e Redis.": {
+    "en": "SQL Server, Oracle, MySQL, PostgreSQL, MongoDB and Redis.",
+    "es": "SQL Server, Oracle, MySQL, PostgreSQL, MongoDB y Redis.",
+    "fr": "SQL Server, Oracle, MySQL, PostgreSQL, MongoDB et Redis."
+  },
+  "APIs REST, testes com Postman, integrações, microsserviços e mensagens Kafka.": {
+    "en": "REST APIs, testing with Postman, integrations, microservices and Kafka messaging.",
+    "es": "APIs REST, pruebas con Postman, integraciones, microservicios y mensajería Kafka.",
+    "fr": "API REST, tests avec Postman, intégrations, microservices et messagerie Kafka."
+  },
+  "Desenvolvimento frontend e backend com Java, JavaScript e PHP.": {
+    "en": "Frontend and backend development with Java, JavaScript and PHP.",
+    "es": "Desarrollo frontend y backend con Java, JavaScript y PHP.",
+    "fr": "Développement frontend et backend avec Java, JavaScript et PHP."
+  },
+  "Monitorização, Automação, Cloud e DevOps": {
+    "en": "Monitoring, Automation, Cloud and DevOps",
+    "es": "Monitorización, automatización, cloud y DevOps",
+    "fr": "Supervision, automatisation, cloud et DevOps"
+  },
+  "Monitorização de aplicações e observabilidade com Grafana, Prometheus, Dynatrace e Zabbix.": {
+    "en": "Application monitoring and observability with Grafana, Prometheus, Dynatrace and Zabbix.",
+    "es": "Monitorización de aplicaciones y observabilidad con Grafana, Prometheus, Dynatrace y Zabbix.",
+    "fr": "Supervision des applications et observabilité avec Grafana, Prometheus, Dynatrace et Zabbix."
+  },
+  "Cloud AWS e Microsoft Azure; contentores com Docker, Kubernetes e OpenShift.": {
+    "en": "AWS and Microsoft Azure cloud; containers with Docker, Kubernetes and OpenShift.",
+    "es": "Cloud AWS y Microsoft Azure; contenedores con Docker, Kubernetes y OpenShift.",
+    "fr": "Cloud AWS et Microsoft Azure ; conteneurs avec Docker, Kubernetes et OpenShift."
+  },
+  "Infraestrutura como código com Terraform e pipelines CI/CD com Git, GitLab e Jenkins.": {
+    "en": "Infrastructure as code with Terraform and CI/CD pipelines with Git, GitLab and Jenkins.",
+    "es": "Infraestructura como código con Terraform y pipelines CI/CD con Git, GitLab y Jenkins.",
+    "fr": "Infrastructure as code avec Terraform et pipelines CI/CD avec Git, GitLab et Jenkins."
+  },
+  "Automação com PowerShell, Bash / Shell scripting, Python e Ansible.": {
+    "en": "Automation with PowerShell, Bash / shell scripting, Python and Ansible.",
+    "es": "Automatización con PowerShell, Bash / Shell scripting, Python y Ansible.",
+    "fr": "Automatisation avec PowerShell, Bash / scripts shell, Python et Ansible."
+  },
+  "Redes e Protocolos": {
+    "en": "Networks and Protocols",
+    "es": "Redes y protocolos",
+    "fr": "Réseaux et protocoles"
+  },
+  "TCP/IP, DNS, DHCP, VPN, HTTP/HTTPS, FTP, SMTP e SSH.": {
+    "en": "TCP/IP, DNS, DHCP, VPN, HTTP/HTTPS, FTP, SMTP and SSH.",
+    "es": "TCP/IP, DNS, DHCP, VPN, HTTP/HTTPS, FTP, SMTP y SSH.",
+    "fr": "TCP/IP, DNS, DHCP, VPN, HTTP/HTTPS, FTP, SMTP et SSH."
+  },
+  "Suporte a redes, switches, routers e firewalls.": {
+    "en": "Support for networks, switches, routers and firewalls.",
+    "es": "Soporte de redes, switches, routers y firewalls.",
+    "fr": "Support des réseaux, switchs, routeurs et pare-feu."
+  },
+  "Cablagem estruturada e infraestrutura de datacenter.": {
+    "en": "Structured cabling and datacenter infrastructure.",
+    "es": "Cableado estructurado e infraestructura de datacenter.",
+    "fr": "Câblage structuré et infrastructure de datacenter."
+  },
+  "Sistemas, Cloud e Integrações": {
+    "en": "Systems, Cloud and Integrations",
+    "es": "Sistemas, cloud e integraciones",
+    "fr": "Systèmes, cloud et intégrations"
+  },
+  "Automação e DevOps": {
+    "en": "Automation and DevOps",
+    "es": "Automatización y DevOps",
+    "fr": "Automatisation et DevOps"
+  },
+  "sistemas, cloud, contentores, bases de dados e automação": {
+    "en": "systems, cloud, containers, databases and automation",
+    "es": "sistemas, cloud, contenedores, bases de datos y automatización",
+    "fr": "systèmes, cloud, conteneurs, bases de données et automatisation"
+  },
+  ". Investigo falhas em integrações e APIs, cruzando dados de transações com logs para identificar o serviço afetado.": {
+    "en": ". I investigate failures in integrations and APIs, cross-checking transaction data with logs to pinpoint the affected service.",
+    "es": ". Investigo fallos en integraciones y APIs, cruzando datos de transacciones con logs para identificar el servicio afectado.",
+    "fr": ". J’analyse les défaillances des intégrations et des API en croisant les données de transactions avec les logs pour identifier le service concerné."
+  },
+  "Na TML, investigo falhas nas integrações do sistema de bilhética navegante. Cruzo dados de transações com logs e respostas de APIs para identificar o serviço afetado e orientar a investigação com as equipas de desenvolvimento e DevOps.": {
+    "en": "At TML, I investigate integration failures in the navegante ticketing system. I cross-check transaction data with logs and API responses to pinpoint the affected service and guide the investigation with the development and DevOps teams.",
+    "es": "En TML, investigo fallos en las integraciones del sistema de billetaje navegante. Cruzo datos de transacciones con logs y respuestas de APIs para identificar el servicio afectado y orientar la investigación con los equipos de desarrollo y DevOps.",
+    "fr": "Chez TML, j’analyse les défaillances d’intégration du système de billettique navegante. Je croise les données de transactions avec les logs et les réponses des API pour identifier le service concerné et orienter l’analyse avec les équipes de développement et DevOps."
+  },
+  "Tenho experiência em administração de sistemas Windows e Linux, bases de dados SQL e NoSQL, cloud (Azure e AWS) e aplicações em contentores com Docker, Kubernetes e OpenShift. Trabalho com scripts em PowerShell, Bash e Python, infraestrutura como código com Terraform e pipelines de integração e entrega contínuas (CI/CD) com Git e Jenkins.": {
+    "en": "I have experience in Windows and Linux system administration, SQL and NoSQL databases, cloud (Azure and AWS) and containerised applications with Docker, Kubernetes and OpenShift. I work with PowerShell, Bash and Python scripts, infrastructure as code with Terraform and continuous integration and delivery (CI/CD) pipelines with Git and Jenkins.",
+    "es": "Tengo experiencia en administración de sistemas Windows y Linux, bases de datos SQL y NoSQL, cloud (Azure y AWS) y aplicaciones en contenedores con Docker, Kubernetes y OpenShift. Trabajo con scripts en PowerShell, Bash y Python, infraestructura como código con Terraform y pipelines de integración y entrega continuas (CI/CD) con Git y Jenkins.",
+    "fr": "J’ai de l’expérience en administration de systèmes Windows et Linux, en bases de données SQL et NoSQL, dans le cloud (Azure et AWS) et avec des applications conteneurisées sous Docker, Kubernetes et OpenShift. Je travaille avec des scripts PowerShell, Bash et Python, l’infrastructure as code avec Terraform et des pipelines d’intégration et de livraison continues (CI/CD) avec Git et Jenkins."
+  },
+  "Na SIC, administrei serviços Microsoft e dispositivos empresariais. A minha experiência inclui também monitorização com Grafana, Dynatrace e Zabbix, desenvolvimento web e coordenação de equipas técnicas de campo.": {
+    "en": "At SIC, I administered Microsoft services and corporate devices. My experience also includes monitoring with Grafana, Dynatrace and Zabbix, web development and coordinating technical field teams.",
+    "es": "En SIC, administré servicios Microsoft y dispositivos empresariales. Mi experiencia incluye también monitorización con Grafana, Dynatrace y Zabbix, desarrollo web y coordinación de equipos técnicos de campo.",
+    "fr": "Chez SIC, j’ai administré les services Microsoft et les appareils de l’entreprise. Mon expérience comprend aussi la supervision avec Grafana, Dynatrace et Zabbix, le développement web et la coordination d’équipes techniques terrain."
+  },
+  "Automação de tarefas e scripts": {
+    "en": "Task automation and scripting",
+    "es": "Automatización de tareas y scripts",
+    "fr": "Automatisation des tâches et scripts"
+  },
+  "Diagnóstico de aplicações e integrações": {
+    "en": "Troubleshooting applications and integrations",
+    "es": "Diagnóstico de aplicaciones e integraciones",
+    "fr": "Diagnostic des applications et des intégrations"
+  },
+  "Desenvolvimento web frontend e backend": {
+    "en": "Frontend and backend web development",
+    "es": "Desarrollo web frontend y backend",
+    "fr": "Développement web frontend et backend"
+  },
+  "Desenvolvimento e manutenção de aplicações web": {
+    "en": "Web application development and maintenance",
+    "es": "Desarrollo y mantenimiento de aplicaciones web",
+    "fr": "Développement et maintenance d’applications web"
+  },
+  "Suporte aplicacional e de produção, sistemas, cloud, integrações e automação. Experiência e competências profissionais de Gabriel Faria.": {
+    "en": "Application and production support, systems, cloud, integrations and automation. Professional experience and skills of Gabriel Faria.",
+    "es": "Soporte de aplicaciones y producción, sistemas, cloud, integraciones y automatización. Experiencia y competencias profesionales de Gabriel Faria.",
+    "fr": "Support applicatif et de production, systèmes, cloud, intégrations et automatisation. Expérience et compétences professionnelles de Gabriel Faria."
+  }
+}
