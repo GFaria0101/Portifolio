@@ -534,31 +534,6 @@
     "es": "Automatización de tareas con Bash, Python y PowerShell y apoyo a la gestión de certificados.",
     "fr": "Automatisation des tâches avec Bash, Python et PowerShell et appui à la gestion des certificats."
   },
-  "Projetos freelance e pessoais em desenvolvimento web, integrações, cloud e automação. Explore o código deste portfólio no GitHub.": {
-    "en": "Freelance and personal projects in web development, integrations, cloud and automation. Explore this portfolio’s code on GitHub.",
-    "es": "Proyectos freelance y personales de desarrollo web, integraciones, cloud y automatización. Explora el código de este portafolio en GitHub.",
-    "fr": "Projets freelance et personnels en développement web, intégrations, cloud et automatisation. Retrouvez le code de ce portfolio sur GitHub."
-  },
-  "Projeto freelance · Desenvolvimento Web e Integrações": {
-    "en": "Freelance project · Web Development and Integrations",
-    "es": "Proyecto freelance · Desarrollo web e integraciones",
-    "fr": "Projet freelance · Développement web et intégrations"
-  },
-  "Desenvolvimento e manutenção de aplicações web com PHP e JavaScript numa equipa Scrum. Investigação de falhas em aplicações Java, APIs e mensagens Kafka, com validação de dados em bases SQL e MongoDB.": {
-    "en": "Development and maintenance of web applications with PHP and JavaScript in a Scrum team. Investigation of failures in Java applications, APIs and Kafka messages, with data validation in SQL databases and MongoDB.",
-    "es": "Desarrollo y mantenimiento de aplicaciones web con PHP y JavaScript en un equipo Scrum. Investigación de fallos en aplicaciones Java, APIs y mensajes Kafka, con validación de datos en bases SQL y MongoDB.",
-    "fr": "Développement et maintenance d’applications web en PHP et JavaScript au sein d’une équipe Scrum. Analyse des défaillances d’applications Java, d’API et de messages Kafka, avec validation des données dans des bases SQL et MongoDB."
-  },
-  "Projeto freelance · Infraestrutura Cloud, Linux e Automação": {
-    "en": "Freelance project · Cloud Infrastructure, Linux and Automation",
-    "es": "Proyecto freelance · Infraestructura cloud, Linux y automatización",
-    "fr": "Projet freelance · Infrastructure cloud, Linux et automatisation"
-  },
-  "Operação de sistemas Linux em AWS e Microsoft Azure, monitorização com Dynatrace e Zabbix e automação de tarefas operacionais com Bash, Python e PowerShell.": {
-    "en": "Operation of Linux systems on AWS and Microsoft Azure, monitoring with Dynatrace and Zabbix and automation of operational tasks with Bash, Python and PowerShell.",
-    "es": "Operación de sistemas Linux en AWS y Microsoft Azure, monitorización con Dynatrace y Zabbix y automatización de tareas operativas con Bash, Python y PowerShell.",
-    "fr": "Exploitation de systèmes Linux sur AWS et Microsoft Azure, supervision avec Dynatrace et Zabbix et automatisation des tâches d’exploitation avec Bash, Python et PowerShell."
-  },
   "Suporte Aplicacional e Gestão de Serviços de TI": {
     "en": "Application Support and IT Service Management",
     "es": "Soporte de aplicaciones y gestión de servicios TI",
@@ -748,5 +723,65 @@
     "en": "Application and production support, systems, cloud, integrations and automation. Professional experience and skills of Gabriel Faria.",
     "es": "Soporte de aplicaciones y producción, sistemas, cloud, integraciones y automatización. Experiencia y competencias profesionales de Gabriel Faria.",
     "fr": "Support applicatif et de production, systèmes, cloud, intégrations et automatisation. Expérience et compétences professionnelles de Gabriel Faria."
+  },
+  "Projetos pessoais em backend, DevOps, observabilidade e automação, com o código disponível no GitHub.": {
+    "en": "Personal projects in backend, DevOps, observability and automation, with the code available on GitHub.",
+    "es": "Proyectos personales de backend, DevOps, observabilidad y automatización, con el código disponible en GitHub.",
+    "fr": "Projets personnels en backend, DevOps, observabilité et automatisation, avec le code disponible sur GitHub."
+  },
+  "Projeto pessoal · Backend e Sistemas Distribuídos": {
+    "en": "Personal project · Backend and Distributed Systems",
+    "es": "Proyecto personal · Backend y Sistemas Distribuidos",
+    "fr": "Projet personnel · Backend et systèmes distribués"
+  },
+  "Projeto pessoal · Observabilidade e Resposta a Incidentes": {
+    "en": "Personal project · Observability and Incident Response",
+    "es": "Proyecto personal · Observabilidad y Respuesta a Incidentes",
+    "fr": "Projet personnel · Observabilité et réponse aux incidents"
+  },
+  "Projeto pessoal · CI/CD e Infraestrutura como Código": {
+    "en": "Personal project · CI/CD and Infrastructure as Code",
+    "es": "Proyecto personal · CI/CD e Infraestructura como Código",
+    "fr": "Projet personnel · CI/CD et infrastructure as code"
+  },
+  "Projeto pessoal · Suporte e Diagnóstico": {
+    "en": "Personal project · Support and Troubleshooting",
+    "es": "Proyecto personal · Soporte y Diagnóstico",
+    "fr": "Projet personnel · Support et diagnostic"
+  },
+  "Projeto pessoal · Aplicação Web Full-Stack": {
+    "en": "Personal project · Full-Stack Web Application",
+    "es": "Proyecto personal · Aplicación Web Full-Stack",
+    "fr": "Projet personnel · Application web full-stack"
+  },
+  "Analisador de Logs": {
+    "en": "Log Analyzer",
+    "es": "Analizador de Logs",
+    "fr": "Analyseur de logs"
+  },
+  "Plataforma fictícia de bilhética digital com compras e carregamentos assíncronos, idempotência, transactional outbox com RabbitMQ, autenticação com Keycloak, recuperação de falhas e observabilidade de ponta a ponta.": {
+    "en": "A fictional digital ticketing platform with asynchronous purchases and card loadings, idempotency, a transactional outbox with RabbitMQ, Keycloak authentication, failure recovery and end-to-end observability.",
+    "es": "Plataforma ficticia de venta digital de billetes con compras y recargas asíncronas, idempotencia, transactional outbox con RabbitMQ, autenticación con Keycloak, recuperación ante fallos y observabilidad de extremo a extremo.",
+    "fr": "Plateforme fictive de billettique numérique avec achats et rechargements asynchrones, idempotence, transactional outbox avec RabbitMQ, authentification Keycloak, reprise après panne et observabilité de bout en bout."
+  },
+  "Simulação reproduzível de um incidente de latência em Kubernetes: do primeiro alerta no Prometheus ao diagnóstico no Grafana, rollback da versão e verificação da recuperação.": {
+    "en": "A reproducible latency incident in Kubernetes: from the first Prometheus alert to diagnosis in Grafana, release rollback and verified recovery.",
+    "es": "Simulación reproducible de un incidente de latencia en Kubernetes: desde la primera alerta en Prometheus hasta el diagnóstico en Grafana, el rollback de la versión y la verificación de la recuperación.",
+    "fr": "Simulation reproductible d’un incident de latence dans Kubernetes : de la première alerte Prometheus au diagnostic dans Grafana, au rollback de la version et à la vérification du rétablissement."
+  },
+  "Pipeline de ponta a ponta: uma API em Python é testada e empacotada pelo Jenkins numa imagem Docker, publicada num cluster Kubernetes criado com Terraform e monitorizada com Prometheus e Grafana.": {
+    "en": "An end-to-end pipeline: a Python API is tested and packaged by Jenkins into a Docker image, deployed to a Kubernetes cluster created with Terraform and monitored with Prometheus and Grafana.",
+    "es": "Pipeline de extremo a extremo: una API en Python es probada y empaquetada por Jenkins en una imagen Docker, desplegada en un clúster Kubernetes creado con Terraform y monitorizada con Prometheus y Grafana.",
+    "fr": "Pipeline de bout en bout : une API Python est testée et empaquetée par Jenkins dans une image Docker, déployée sur un cluster Kubernetes créé avec Terraform et supervisée avec Prometheus et Grafana."
+  },
+  "Ferramenta de linha de comandos que importa logs de aplicação para SQLite e resume eventos por nível, com uma extensão para Chrome e Edge que captura erros de consola, de rede e HTTP.": {
+    "en": "A command-line tool that imports application logs into SQLite and summarizes events by level, with a Chrome and Edge extension that captures console, network and HTTP errors.",
+    "es": "Herramienta de línea de comandos que importa logs de aplicación a SQLite y resume los eventos por nivel, con una extensión para Chrome y Edge que captura errores de consola, de red y HTTP.",
+    "fr": "Outil en ligne de commande qui importe des logs applicatifs dans SQLite et résume les événements par niveau, avec une extension Chrome et Edge qui capture les erreurs de console, réseau et HTTP."
+  },
+  "Plataforma de vendas e relacionamento com clientes para quiosques: agenda, distribuição de contactos, metas, relatórios e gestão de equipas, com controlo de acesso por organização, quiosque e utilizador.": {
+    "en": "A sales and customer relationship platform for kiosks: scheduling, contact assignment, goals, reports and team management, with access control by organization, kiosk and user.",
+    "es": "Plataforma de ventas y relación con clientes para quioscos: agenda, distribución de contactos, metas, informes y gestión de equipos, con control de acceso por organización, quiosco y usuario.",
+    "fr": "Plateforme de vente et de relation client pour kiosques : agenda, répartition des contacts, objectifs, rapports et gestion d’équipes, avec contrôle d’accès par organisation, kiosque et utilisateur."
   }
 }
