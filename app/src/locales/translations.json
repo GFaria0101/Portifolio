@@ -159,10 +159,10 @@
     "es": "Proyecto personal",
     "fr": "Projet personnel"
   },
-  "Site para apresentar a minha experiência em suporte aplicacional, sistemas e automação. Adaptado a partir do portfólio de MarciaBM.": {
-    "en": "A website presenting my experience in application support, systems and automation. Adapted from MarciaBM’s portfolio.",
-    "es": "Sitio web para presentar mi experiencia en soporte de aplicaciones, sistemas y automatización. Adaptado del portafolio de MarciaBM.",
-    "fr": "Site présentant mon expérience en support applicatif, systèmes et automatisation. Adapté du portfolio de MarciaBM."
+  "Site para apresentar a minha experiência em suporte aplicacional, sistemas e automação.": {
+    "en": "A website presenting my experience in application support, systems and automation.",
+    "es": "Sitio web para presentar mi experiencia en soporte de aplicaciones, sistemas y automatización.",
+    "fr": "Site présentant mon expérience en support applicatif, systèmes et automatisation."
   },
   "Experiência": {
     "en": "Experience",
