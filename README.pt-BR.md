@@ -46,15 +46,16 @@ npm run dev -- --host 0.0.0.0 --port 3001
 - `app/src/i18n.jsx`: idioma, conteúdo traduzido e preferência do visitante.
 - `app/src/theme.js`: cores dos temas claro e escuro.
 
-## Gerar a versão de publicação
+## Publicação
+
+Cada envio para a `main` executa o workflow [Deploy](.github/workflows/deploy.yml), que gera o site com `npm run build` e publica a pasta `dist/` no GitHub Pages. Para conferir a versão de produção localmente:
 
 ```sh
 npm run build
-python3 scripts/generate-cv-pdfs.py
-python3 scripts/publish-files.py
+npm run preview
 ```
 
-O build é gerado em `dist/`. O script copia os arquivos de publicação para a raiz do repositório, utilizada pelo GitHub Pages na branch `main`. As alterações devem ser feitas nos fontes em `app/`, antes de gerar uma nova versão.
+Após alterar dados profissionais, execute `python3 scripts/generate-cv-pdfs.py` depois do build para atualizar os PDFs do currículo em `app/public/cv/`.
 
 ## Idiomas
 

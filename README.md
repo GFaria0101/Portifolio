@@ -44,15 +44,16 @@ npm run dev -- --host 0.0.0.0 --port 3001
 - `app/src/i18n.jsx`: language selection, translated content, and visitor preference.
 - `app/src/theme.js`: light and dark theme colors.
 
-## Build for GitHub Pages
+## Deployment
+
+Every push to `main` runs the [Deploy](.github/workflows/deploy.yml) workflow, which builds the site with `npm run build` and publishes `dist/` to GitHub Pages. To check the production build locally:
 
 ```sh
 npm run build
-python3 scripts/generate-cv-pdfs.py
-python3 scripts/publish-files.py
+npm run preview
 ```
 
-The build is generated in `dist/`. The publishing script copies the output to the repository root, which GitHub Pages serves from `main`. Make changes in `app/` before rebuilding.
+After changing professional information, run `python3 scripts/generate-cv-pdfs.py` after the build to refresh the résumé PDFs in `app/public/cv/`.
 
 ## Languages
 
