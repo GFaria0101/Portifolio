@@ -1,5 +1,5 @@
-import lottie from 'lottie-web';
-import React, {useRef,useEffect } from "react";
+import React, {useRef } from "react";
+import useLottie from '../../components/useLottie';
 // import { Component } from "react";
 // import banner from "./greeting-01.svg"
 
@@ -7,17 +7,7 @@ import React, {useRef,useEffect } from "react";
 export default function BannerImg(props){
     const container = useRef(null)
     const {className} = props;
-    useEffect(() => {
-      const animation = lottie.loadAnimation({
-        container: container.current,
-        renderer: 'svg',
-        loop: true,
-        autoplay: true,
-        path: 'lottie-files/greeting/back.json',
-        height: '1024px'
-      })
-      return () => animation.destroy();
-    }, [])
+    useLottie(container, 'lottie-files/greeting/back.json', {height: '1024px'})
     return (
       <div className="App">
         <div className={"container "+className} ref={container} ></div>

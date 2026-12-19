@@ -1,19 +1,9 @@
-import React, {useEffect, useRef} from "react";
+import React, {useRef} from "react";
+import useLottie from '../../../components/useLottie';
 // import React, {useRef,useEffect,Component } from "react";
-// import lottie from 'lottie-web';
-import lottie from "lottie-web";
 export default function FullStackImg(){
     const container = useRef(null)
-    useEffect(() => {
-      const animation = lottie.loadAnimation({
-        container: container.current,
-        renderer: 'svg',
-        loop: true,
-        autoplay: true,
-        path: 'lottie-files/skills/web/web.json'
-      })
-      return () => animation.destroy();
-    }, [])
+    useLottie(container, 'lottie-files/skills/web/web.json')
     return (
       <div className="App">
         <div className="container" ref={container}></div>

@@ -1,18 +1,9 @@
-import React, {useRef,useEffect } from "react";
-import lottie from 'lottie-web';
+import React, {useRef } from "react";
+import useLottie from '../../components/useLottie';
 export default function AboutMeImg(){
 
     const container = useRef(null)
-    useEffect(() => {
-      const animation = lottie.loadAnimation({
-        container: container.current,
-        renderer: 'svg',
-        loop: true,
-        autoplay: true,
-        path: 'lottie-files/aboutMe/about2.json'
-      })
-      return () => animation.destroy();
-    }, [])
+    useLottie(container, 'lottie-files/aboutMe/about2.json')
     return (
         <div className="container" ref={container}></div>
     );

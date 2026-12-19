@@ -1,18 +1,9 @@
-import React, {useRef,useEffect } from "react";
-import lottie from 'lottie-web';
+import React, {useRef } from "react";
+import useLottie from '../../components/useLottie';
 export default function AddressImg(){
 
     const container = useRef(null)
-    useEffect(() => {
-      const animation = lottie.loadAnimation({
-        container: container.current,
-        renderer: 'svg',
-        loop: true,
-        autoplay: true,
-        path: "lottie-files/contact/cont.json"
-      })
-      return () => animation.destroy();
-    }, [])
+    useLottie(container, 'lottie-files/contact/cont.json')
     return (
       <div className="App">
         <div className="container" ref={container}></div>

@@ -1,13 +1,14 @@
-import React, { Component } from "react";
+import React, { Component, Suspense, lazy } from "react";
 import { HashRouter as Router, Route, Routes } from "react-router-dom";
-import CV from '../pages/cv/CV.jsx';
 import Home from "../pages/home/HomeComponent.jsx";
-import Splash from "../pages/splash/Splash.jsx";
-import Education from "../pages/EduEx/EducationComponent.jsx";
-import Contact from "../pages/contact/ContactComponent.jsx";
-import Projects from "../pages/projects/Projects.jsx";
 import { settings } from "../portfolio.jsx";
-import AboutMeComponent from "../pages/aboutMe/AboutMeComponent.jsx";
+
+const CV = lazy(() => import('../pages/cv/CV.jsx'));
+const Splash = lazy(() => import("../pages/splash/Splash.jsx"));
+const Education = lazy(() => import("../pages/EduEx/EducationComponent.jsx"));
+const Contact = lazy(() => import("../pages/contact/ContactComponent.jsx"));
+const Projects = lazy(() => import("../pages/projects/Projects.jsx"));
+const AboutMeComponent = lazy(() => import("../pages/aboutMe/AboutMeComponent.jsx"));
 
 // Initialize Google Analytics page tracking
 // ReactGA.initialize("YOUR_GOOGLE_ANALYTICS_TRACKING_ID");
@@ -18,6 +19,7 @@ class Main extends Component {
     return (
         <div>
           <Router>
+            <Suspense fallback={null}>
             <Routes>
               <Route path="/cv" element={<CV/>}/>
               {settings.isSplash ? (
@@ -80,6 +82,7 @@ class Main extends Component {
                   </>
               )}
             </Routes>
+            </Suspense>
           </Router>
         </div>
     );
