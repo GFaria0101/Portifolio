@@ -788,5 +788,15 @@
     "en": "In preparation",
     "es": "En preparación",
     "fr": "En préparation"
+  },
+  "Projeto pessoal · Mensageria e Plataforma DevOps": {
+    "en": "Personal project · Messaging and DevOps Platform",
+    "es": "Proyecto personal · Mensajería y Plataforma DevOps",
+    "fr": "Projet personnel · Messagerie et plateforme DevOps"
+  },
+  "Plataforma fictícia de e-mail transacional: API em Java, dispatcher em Go e worker em Python ligados por Kafka, com outbox transacional, entrega por SMTP, bounces lidos por IMAP e sonda sintética com POP3. Monitorizada com Prometheus, Grafana e Kibana, testada de ponta a ponta em Kubernetes, com GitOps via ArgoCD e infraestrutura para a Azure descrita em Terraform, Ansible e Puppet.": {
+    "en": "A fictional transactional e-mail platform: a Java API, a Go dispatcher and a Python worker connected through Kafka, with a transactional outbox, SMTP delivery, bounces read over IMAP and a synthetic probe using POP3. Monitored with Prometheus, Grafana and Kibana, tested end to end on Kubernetes, with GitOps through ArgoCD and Azure infrastructure defined in Terraform, Ansible and Puppet.",
+    "es": "Plataforma ficticia de correo electrónico transaccional: una API en Java, un dispatcher en Go y un worker en Python conectados por Kafka, con transactional outbox, entrega por SMTP, rebotes leídos por IMAP y una sonda sintética con POP3. Monitorizada con Prometheus, Grafana y Kibana, probada de extremo a extremo en Kubernetes, con GitOps mediante ArgoCD e infraestructura para Azure definida en Terraform, Ansible y Puppet.",
+    "fr": "Plateforme fictive d'e-mails transactionnels : une API en Java, un dispatcher en Go et un worker en Python reliés par Kafka, avec transactional outbox, envoi par SMTP, rebonds lus via IMAP et sonde synthétique en POP3. Supervisée avec Prometheus, Grafana et Kibana, testée de bout en bout sur Kubernetes, avec GitOps via ArgoCD et une infrastructure Azure décrite en Terraform, Ansible et Puppet."
   }
 }
