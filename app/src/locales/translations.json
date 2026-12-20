@@ -334,16 +334,6 @@
     "es": "Certificaciones e insignias",
     "fr": "Certifications et badges"
   },
-  "Certificações em andamento": {
-    "en": "Certifications in progress",
-    "es": "Certificaciones en curso",
-    "fr": "Certifications en cours"
-  },
-  "Em breve, novidades por aqui.": {
-    "en": "Updates coming soon.",
-    "es": "Pronto habrá novedades.",
-    "fr": "Des nouvelles bientôt."
-  },
   "Veja meu currículo": {
     "en": "View my resume",
     "es": "Ver mi currículum",
@@ -783,5 +773,20 @@
     "en": "A sales and customer relationship platform for kiosks: scheduling, contact assignment, goals, reports and team management, with access control by organization, kiosk and user.",
     "es": "Plataforma de ventas y relación con clientes para quioscos: agenda, distribución de contactos, metas, informes y gestión de equipos, con control de acceso por organización, quiosco y usuario.",
     "fr": "Plateforme de vente et de relation client pour kiosques : agenda, répartition des contacts, objectifs, rapports et gestion d’équipes, avec contrôle d’accès par organisation, kiosque et utilisateur."
+  },
+  "A caminho das próximas certificações": {
+    "en": "On the way to my next certifications",
+    "es": "Rumbo a mis próximas certificaciones",
+    "fr": "En route vers mes prochaines certifications"
+  },
+  "Em preparação para estas certificações em cloud, infraestrutura como código, Kubernetes e Linux.": {
+    "en": "Preparing for these certifications in cloud, infrastructure as code, Kubernetes and Linux.",
+    "es": "Preparándome para estas certificaciones en cloud, infraestructura como código, Kubernetes y Linux.",
+    "fr": "En préparation de ces certifications en cloud, infrastructure as code, Kubernetes et Linux."
+  },
+  "Em preparação": {
+    "en": "In preparation",
+    "es": "En preparación",
+    "fr": "En préparation"
   }
 }
