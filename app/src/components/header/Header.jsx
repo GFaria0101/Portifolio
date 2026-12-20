@@ -7,7 +7,6 @@ import { NavLink, Link } from "react-router-dom";
 import { settings } from "../../portfolio.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
 import SeoHeader from "../seoHeader/SeoHeader.jsx";
-// import { Navbar } from "react-bootstrap";
 
 class Header extends Component {
   static contextType=LanguageContext;
@@ -33,7 +32,6 @@ class Header extends Component {
                 <NavLink
                     to="/home"
                     tag={Link}
-                    // activeStyle={{ fontWeight: "bold" }}
                     style={{color: theme.text}}
                 >
                   {t('Início')}
@@ -43,7 +41,6 @@ class Header extends Component {
                 <NavLink
                     to="/about"
                     tag={Link}
-                    // activeStyle={{ fontWeight: "bold" }}
                     style={{color: theme.text}}
                 >
                   {t('Sobre mim')}
@@ -53,7 +50,6 @@ class Header extends Component {
                 <NavLink
                     to="/education"
                     tag={Link}
-                    // activeStyle={{ fontWeight: "bold" }}
                     style={{color: theme.text}}
                 >
                   {t('Experiência e Formação')}
@@ -64,7 +60,6 @@ class Header extends Component {
                 <NavLink
                     to="/projects"
                     tag={Link}
-                    // activeStyle={{ fontWeight: "bold" }}
                     style={{color: theme.text}}
                 >
                   {t('Projetos')}
@@ -74,7 +69,6 @@ class Header extends Component {
                 <NavLink
                     to="/contact"
                     tag={Link}
-                    // activeStyle={{ fontWeight: "bold" }}
                     style={{color: theme.text}}
                 >
                   {t('Contacto')}

@@ -1,7 +1,6 @@
 import {useLanguage} from '../../i18n.jsx';
 import React from "react";
 import "./Greeting.css";
-// import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button.jsx";
 import {Fade} from "react-awesome-reveal";
 import BannerImg from "./BannerImg.jsx";

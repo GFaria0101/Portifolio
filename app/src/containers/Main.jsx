@@ -10,9 +10,6 @@ const Contact = lazy(() => import("../pages/contact/ContactComponent.jsx"));
 const Projects = lazy(() => import("../pages/projects/Projects.jsx"));
 const AboutMeComponent = lazy(() => import("../pages/aboutMe/AboutMeComponent.jsx"));
 
-// Initialize Google Analytics page tracking
-// ReactGA.initialize("YOUR_GOOGLE_ANALYTICS_TRACKING_ID");
-
 class Main extends Component {
 
   render() {
@@ -44,10 +41,6 @@ class Main extends Component {
                         path="/contact"
                         element={<Contact theme={this.props.theme} />}
                     />
-                    {/*<Route*/}
-                    {/*    path="/splash"*/}
-                    {/*    element={<Splash theme={this.props.theme} />}*/}
-                    {/*/>*/}
                     <Route
                         path="/projects"
                         element={<Projects theme={this.props.theme} />}

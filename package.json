@@ -15,7 +15,6 @@
     "react-awesome-reveal": "4.3.1",
     "react-bootstrap": "2.10.9",
     "react-dom": "18.2.0",
-    "react-helmet": "6.1.0",
     "react-router-dom": "7.1.5",
     "react-tooltip": "^5.28.0",
     "styled-components": "6.1.15",
@@ -24,32 +23,6 @@
   },
   "devDependencies": {
     "@iconify/icons-logos": "^1.0.9",
-    "@iconify/react": "5.2.0",
-    "husky": "9.1.7",
-    "lint-staged": "15.4.3"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "lint-staged"
-    }
-  },
-  "lint-staged": {
-    "*.json": "prettier-package-json --write",
-    "*.{js,jsx,css,md}": "prettier --write"
+    "@iconify/react": "5.2.0"
   }
 }

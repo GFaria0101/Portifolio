@@ -68,7 +68,6 @@ export default function TopButton({ theme }) {
       onMouseLeave={() => onMouseLeave(theme.body, theme.text)}
     >
       <Icon icon={"mingcute:arrow-up-fill"} id="arrow" />
-      {/*<i className="iconify" data-icon={"mingcute--arrow-up-fill"} id="arrow" aria-hidden="true" />*/}
     </div>
   );
 }

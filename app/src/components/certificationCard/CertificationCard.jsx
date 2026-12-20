@@ -1,13 +1,11 @@
 import React, { Component } from "react";
 import "./CertificationCard.css";
-import { Fade } from "react-awesome-reveal";
 
 class CertificationCard extends Component {
   render() {
     const certificate = this.props.certificate;
     const theme = this.props.theme;
     return (
-      // <Fade direction={"up"} duration={2000} distance="20px">
         <div className="cert-card">
           <div className="content">
             <div className="content-overlay"></div>
@@ -45,7 +43,6 @@ class CertificationCard extends Component {
             <span>Certification code: {certificate.certification_code}</span>
           </div>
         </div>
-      // </Fade>
     );
   }
 }

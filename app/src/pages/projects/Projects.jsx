@@ -8,7 +8,6 @@ import TopButton from "../../components/topButton/TopButton.jsx";
 import {Fade} from "react-awesome-reveal";
 import {Card} from "react-bootstrap";
 import "./Projects.css";
-import ProjectsImg from "./ProjectsImg.jsx";
 import {Icon} from "@iconify/react";
 
 class Projects extends Component {
@@ -23,9 +22,6 @@ class Projects extends Component {
                 <div className="basic-projects">
                     <Fade direction={"up"} duration={2000} triggerOnce={true}>
                         <div className="projects-heading-div">
-                            {/*<div className="projects-heading-img-div">*/}
-                            {/*    <ProjectsImg theme={theme}/>*/}
-                            {/*</div>*/}
                             <div className="projects-heading-text-div">
                                 <h1
                                     className="projects-heading-text"
@@ -44,7 +40,6 @@ class Projects extends Component {
                     </Fade>
                 </div>
                 <div className="repo-cards-div-main">
-                    {/*<CardColumns>*/}
                     {projectcards.list.map((proj, index) => {
                         return (
                             <Card key={index} className="h-100">
@@ -116,7 +111,6 @@ class Projects extends Component {
                             </Card>
                         );
                     })}
-                    {/*</CardColumns>*/}
                 </div>
                 <Footer theme={this.props.theme} onToggle={this.props.onToggle}/>
                 <TopButton theme={this.props.theme}/>
