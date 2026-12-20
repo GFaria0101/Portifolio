@@ -1,19 +1,13 @@
+import {useEffect} from "react";
 import {useLanguage} from '../../i18n.jsx';
-import React from "react";
-import { Helmet } from "react-helmet";
 
-function SeoHeader() {
-    const {t,locale,portfolio}=useLanguage();
-    const {seo}=portfolio;
-  return (
-    <Helmet>
-      <title>{seo.title}</title>
-      <meta name="description" content={seo.description} />
-      <meta property="og:title" content={seo?.og?.title} />
-      <meta property="og:type" content={seo?.og?.type} />
-      <meta property="og:url" content={seo?.og?.url} />
-    </Helmet>
-  );
+// The share tags live in index.html; only the title and description follow the selected language.
+export default function SeoHeader() {
+  const {portfolio} = useLanguage();
+  const {seo} = portfolio;
+  useEffect(() => {
+    document.title = seo.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', seo.description);
+  }, [seo.title, seo.description]);
+  return null;
 }
-
-export default SeoHeader;
