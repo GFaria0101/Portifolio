@@ -813,5 +813,15 @@
     "en": "A fictional parcel customs service and its delivery platform: a Python API with RabbitMQ over TLS and PostgreSQL, a Jenkins pipeline with SonarQube and Checkmarx KICS, and canary releases on Kubernetes with Helm, ArgoCD and Istio, aborted automatically when a check fails. The AWS infrastructure is written in Terraform and tested on a local emulator.",
     "es": "Servicio ficticio de despacho aduanero de paquetes y su plataforma de entrega: una API en Python con RabbitMQ por TLS y PostgreSQL, un pipeline de Jenkins con SonarQube y Checkmarx KICS, y entregas canary en Kubernetes con Helm, ArgoCD e Istio, canceladas automáticamente si falla la verificación. La infraestructura de AWS está escrita en Terraform y se prueba en un emulador local.",
     "fr": "Service fictif de dédouanement de colis et sa plateforme de livraison : une API en Python avec RabbitMQ via TLS et PostgreSQL, un pipeline Jenkins avec SonarQube et Checkmarx KICS, et des déploiements canary sur Kubernetes avec Helm, ArgoCD et Istio, annulés automatiquement si la vérification échoue. L’infrastructure AWS est décrite en Terraform et testée sur un émulateur local."
+  },
+  "Projeto pessoal · Automação e Resposta a Incidentes": {
+    "en": "Personal project · Automation and Incident Response",
+    "es": "Proyecto personal · Automatización y Respuesta a Incidentes",
+    "fr": "Projet personnel · Automatisation et Réponse aux Incidents"
+  },
+  "Automação de plantão que corrige servidores sozinha e sabe quando parar: o Prometheus deteta a falha, o n8n decide e o Ansible corrige por SSH. Limita as tentativas, pede aprovação humana antes de desfazer alterações manuais e chama uma pessoa quando não consegue resolver. Seis incidentes reproduzíveis com verificação automática.": {
+    "en": "On-call automation that fixes servers by itself and knows when to stop: Prometheus detects the failure, n8n decides and Ansible fixes it over SSH. It limits its attempts, asks a person before undoing manual changes and calls someone when it cannot solve the problem. Six reproducible incidents with automated verification.",
+    "es": "Automatización de guardia que corrige servidores por sí sola y sabe cuándo parar: Prometheus detecta el fallo, n8n decide y Ansible lo corrige por SSH. Limita los intentos, pide aprobación humana antes de deshacer cambios manuales y llama a una persona cuando no consigue resolverlo. Seis incidentes reproducibles con verificación automática.",
+    "fr": "Automatisation d’astreinte qui corrige les serveurs seule et sait quand s’arrêter : Prometheus détecte la panne, n8n décide et Ansible corrige via SSH. Elle limite ses tentatives, demande une approbation humaine avant d’annuler des modifications manuelles et appelle une personne quand elle n’y arrive pas. Six incidents reproductibles avec vérification automatique."
   }
 }
