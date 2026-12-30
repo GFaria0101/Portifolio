@@ -803,5 +803,15 @@
     "en": "A reproducible incident lab for a fictional order service with a Redis queue: a frozen worker, a memory leak and a Redis outage. Zabbix detects each failure, sends the alert through a webhook and confirms the recovery, with an automated check that no accepted order is lost.",
     "es": "Laboratorio reproducible de incidentes en un servicio ficticio de pedidos con cola en Redis: worker bloqueado, fuga de memoria y caída de Redis. Zabbix detecta cada fallo, envía la alerta por webhook y confirma la recuperación, con una verificación automática de que no se pierde ningún pedido aceptado.",
     "fr": "Laboratoire reproductible d’incidents sur un service fictif de commandes avec file d’attente Redis : worker bloqué, fuite de mémoire et panne de Redis. Zabbix détecte chaque défaillance, envoie l’alerte par webhook et confirme le rétablissement, avec une vérification automatique qu’aucune commande acceptée n’est perdue."
+  },
+  "Projeto pessoal · Plataforma DevOps, Cloud e Segurança": {
+    "en": "Personal project · DevOps Platform, Cloud and Security",
+    "es": "Proyecto personal · Plataforma DevOps, Cloud y Seguridad",
+    "fr": "Projet personnel · Plateforme DevOps, Cloud et Sécurité"
+  },
+  "Serviço fictício de desalfandegamento de encomendas e a sua plataforma de entrega: API em Python com RabbitMQ por TLS e PostgreSQL, pipeline Jenkins com SonarQube e Checkmarx KICS, e entrega canário em Kubernetes com Helm, ArgoCD e Istio, cancelada automaticamente se a verificação falhar. A infraestrutura AWS está em Terraform e é testada num emulador local.": {
+    "en": "A fictional parcel customs service and its delivery platform: a Python API with RabbitMQ over TLS and PostgreSQL, a Jenkins pipeline with SonarQube and Checkmarx KICS, and canary releases on Kubernetes with Helm, ArgoCD and Istio, aborted automatically when a check fails. The AWS infrastructure is written in Terraform and tested on a local emulator.",
+    "es": "Servicio ficticio de despacho aduanero de paquetes y su plataforma de entrega: una API en Python con RabbitMQ por TLS y PostgreSQL, un pipeline de Jenkins con SonarQube y Checkmarx KICS, y entregas canary en Kubernetes con Helm, ArgoCD e Istio, canceladas automáticamente si falla la verificación. La infraestructura de AWS está escrita en Terraform y se prueba en un emulador local.",
+    "fr": "Service fictif de dédouanement de colis et sa plateforme de livraison : une API en Python avec RabbitMQ via TLS et PostgreSQL, un pipeline Jenkins avec SonarQube et Checkmarx KICS, et des déploiements canary sur Kubernetes avec Helm, ArgoCD et Istio, annulés automatiquement si la vérification échoue. L’infrastructure AWS est décrite en Terraform et testée sur un émulateur local."
   }
 }
